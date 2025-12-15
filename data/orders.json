@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cb6a58eb1d16c72f11036818b4ac208f",
+    "userId": "u1",
+    "restaurantId": "r1",
+    "timestamp": "2025-12-15T00:45:38.911Z"
+  },
+  {
+    "id": "a0a124f804cf727ced832e3b8b43e22e",
+    "userId": "1bfe2f09962d2a2bb0a538fbcc36e0f0",
+    "restaurantId": "r1",
+    "timestamp": "2025-12-15T00:46:17.587Z"
+  },
+  {
+    "id": "ed7dcceaa9d002139df1b396faec6f3f",
+    "userId": "1bfe2f09962d2a2bb0a538fbcc36e0f0",
+    "restaurantId": "r1",
+    "timestamp": "2025-12-15T00:58:16.231Z"
+  },
+  {
+    "id": "3cbe41a3b526df317f67345ba45f0a24",
+    "userId": "1bfe2f09962d2a2bb0a538fbcc36e0f0",
+    "restaurantId": "r3",
+    "timestamp": "2025-12-15T01:21:13.442Z"
+  }
+]

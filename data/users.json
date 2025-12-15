@@ -1,0 +1,23 @@
+[
+  {
+    "id": "u1",
+    "name": "Admin User",
+    "email": "admin@example.com",
+    "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "isAdmin": true
+  },
+  {
+    "id": "u2",
+    "name": "Regular User",
+    "email": "user@example.com",
+    "passwordHash": "6c5210bdbded2b4e1a5f6b6cb5d3e1a55869a0f16ef6cbd97e9b0ed075dbd6d8",
+    "isAdmin": false
+  },
+  {
+    "id": "1bfe2f09962d2a2bb0a538fbcc36e0f0",
+    "name": "Mohamed amini",
+    "email": "MohamedAmini740@gmail.com",
+    "passwordHash": "3f0a3330134eca21d6fb1b647725532a4986fa8da3a037d89eeadf0165f99069",
+    "isAdmin": false
+  }
+]

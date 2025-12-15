@@ -1,0 +1,347 @@
+[
+    {
+      "id": "r1",
+      "name": "La Piazza",
+      "cuisine": "Italian",
+      "rating": 4.7,
+      "description": "Authentic Italian pizza and pasta with a cozy family atmosphere.",
+      "location": "Moscow, Tverskaya St. 12"
+    },
+    {
+      "id": "r2",
+      "name": "Sakura Sushi",
+      "cuisine": "Japanese",
+      "rating": 4.5,
+      "description": "Fresh sushi and sashimi prepared by experienced chefs.",
+      "location": "St. Petersburg, Nevsky Ave. 88"
+    },
+    {
+      "id": "r3",
+      "name": "Taj Spice",
+      "cuisine": "Indian",
+      "rating": 4.2,
+      "description": "Traditional curries and tandoori dishes with rich spices.",
+      "location": "Kazan, Kremlin St. 5"
+    },
+    {
+      "id": "r4",
+      "name": "Le Gourmet",
+      "cuisine": "French",
+      "rating": 4.8,
+      "description": "Fine dining experience featuring modern French cuisine.",
+      "location": "Sochi, Riviera Blvd. 3"
+    },
+    {
+      "id": "r5",
+      "name": "Casa Marrakesh",
+      "cuisine": "Moroccan",
+      "rating": 4.6,
+      "description": "Tagines, couscous, and mint tea served in traditional decor.",
+      "location": "Moscow, Arbat St. 25"
+    },
+    {
+      "id": "r6",
+      "name": "Burger Hub",
+      "cuisine": "American",
+      "rating": 4.1,
+      "description": "Juicy burgers, crispy fries, and homemade sauces.",
+      "location": "Yekaterinburg, Lenina Ave. 40"
+    },
+    {
+      "id": "r7",
+      "name": "Dragon Wok",
+      "cuisine": "Chinese",
+      "rating": 4.3,
+      "description": "Classic Chinese stir-fries, noodles, and dumplings.",
+      "location": "Novosibirsk, Krasny Ave. 19"
+    },
+    {
+      "id": "r8",
+      "name": "El Toro",
+      "cuisine": "Mexican",
+      "rating": 4.4,
+      "description": "Tacos, burritos, and spicy salsas inspired by Mexican street food.",
+      "location": "Moscow, Sadovaya St. 55"
+    },
+    {
+      "id": "r9",
+      "name": "Green Bowl",
+      "cuisine": "Vegetarian",
+      "rating": 4.6,
+      "description": "Healthy vegetarian and vegan dishes made from fresh ingredients.",
+      "location": "St. Petersburg, Ligovsky Ave. 102"
+    },
+    {
+      "id": "r10",
+      "name": "Istanbul Grill",
+      "cuisine": "Turkish",
+      "rating": 4.5,
+      "description": "Grilled kebabs, pide, and traditional Turkish desserts.",
+      "location": "Moscow, Kuznetsky Most 7"
+    },
+    {
+      "id": "r11",
+      "name": "Nordic Catch",
+      "cuisine": "Seafood",
+      "rating": 4.7,
+      "description": "Fresh fish and seafood inspired by Scandinavian cuisine.",
+      "location": "Murmansk, Portovaya St. 2"
+    },
+    {
+      "id": "r12",
+      "name": "Café Central",
+      "cuisine": "Cafe",
+      "rating": 4.0,
+      "description": "Coffee, desserts, and light meals in a relaxed atmosphere.",
+      "location": "Moscow, Pokrovka St. 10"
+    },
+    {
+        "id": "57506d62f57802807471dcd1",
+        "name": "Morris Park Bake Shop",
+        "cuisine": "Italian",
+        "rating": 4,
+        "description": "Categories: Italian, Polynesian, Coffee. Grades: 2, 6, 10, 9, 14.",
+        "location": "40.848447, -73.856077"
+      },
+      {
+        "id": "57506d62f57802807471dcd2",
+        "name": "Dj Reynolds Pub And Restaurant",
+        "cuisine": "Pancakes",
+        "rating": 2,
+        "description": "Categories: Pancakes, Californian, African. Grades: 2, 11, 12, 12.",
+        "location": "40.7676919, -73.9851356"
+      },
+      {
+        "id": "57506d62f57802807471dcd3",
+        "name": "Wendy'S",
+        "cuisine": "Fruits",
+        "rating": 4,
+        "description": "Categories: Fruits, Greek, Chinese. Grades: 8, 23, 12, 12.",
+        "location": "40.662942, -73.961704"
+      },
+      {
+        "id": "57506d62f57802807471dcd4",
+        "name": "Riviera Caterer",
+        "cuisine": "Japanese",
+        "rating": 5,
+        "description": "Categories: Japanese. Grades: 5, 7, 12, 12.",
+        "location": "40.579505, -73.98242"
+      },
+      {
+        "id": "57506d62f57802807471dcd5",
+        "name": "Brunos On The Boulevard",
+        "cuisine": "Vegetarian",
+        "rating": 2,
+        "description": "Categories: Vegetarian, Smoothies, Donuts, Southwestern. Grades: 38, 10, 7, 13.",
+        "location": "40.7643124, -73.8803827"
+      },
+      {
+        "id": "57506d62f57802807471dcd6",
+        "name": "Kosher Island",
+        "cuisine": "Caribbean",
+        "rating": 4,
+        "description": "Categories: Caribbean, Puerto Rican. Grades: 9, 12, 12, 9.",
+        "location": "40.6119572, -74.1377286"
+      },
+      {
+        "id": "57506d62f57802807471dcd7",
+        "name": "Tov Kosher Kitchen",
+        "cuisine": "Steak",
+        "rating": 3,
+        "description": "Categories: Steak, Creole, Cajun. Grades: 20, 13, 13, 25.",
+        "location": "40.7311739, -73.8601152"
+      },
+      {
+        "id": "57506d62f57802807471dcd8",
+        "name": "Taste The Tropics Ice Cream",
+        "cuisine": "French",
+        "rating": 2,
+        "description": "Categories: French, South and Central American. Grades: 12, 8, 5, 8.",
+        "location": "40.6408271, -73.9482609"
+      },
+      {
+        "id": "57506d62f57802807471dcd9",
+        "name": "Wilken'S Fine Food",
+        "cuisine": "Hotdogs",
+        "rating": 4,
+        "description": "Categories: Hotdogs, Vietnamese, Italian, Tex-Mex. Grades: 10, 10, 8, 10, 13, 9.",
+        "location": "40.6199034, -73.9068506"
+      },
+      {
+        "id": "57506d62f57802807471dcda",
+        "name": "Regina Caterers",
+        "cuisine": "Sandwiches",
+        "rating": 4,
+        "description": "Categories: Sandwiches, Middle Eastern, Turkish, Dominican. Grades: 12, 12, 11, 2, 11.",
+        "location": "40.628886, -74.005289"
+      },
+      {
+        "id": "57506d62f57802807471dcdb",
+        "name": "Wild Asia",
+        "cuisine": "Cajun",
+        "rating": 3,
+        "description": "Categories: Cajun, Juice, Brazilian, Creole, Korean. Grades: 11, 4, 3.",
+        "location": "40.8502883, -73.8786113"
+      },
+      {
+        "id": "57506d62f57802807471dcdc",
+        "name": "C and C Catering Service",
+        "cuisine": "Polynesian",
+        "rating": 0,
+        "description": "Categories: Polynesian. Grades: 5, 2, 5, 2.",
+        "location": "40.6117489, -73.9973325"
+      },
+      {
+        "id": "57506d62f57802807471dcdd",
+        "name": "May May Kitchen",
+        "cuisine": "Gelato",
+        "rating": 3,
+        "description": "Categories: Gelato. Grades: 21, 7, 56, 27, 27.",
+        "location": "40.6730975, -73.871194"
+      },
+      {
+        "id": "57506d62f57802807471dcde",
+        "name": "Carvel Ice Cream",
+        "cuisine": "Caribbean",
+        "rating": 5,
+        "description": "Categories: Caribbean. Grades: 2, 13, 3, 12, 13.",
+        "location": "40.6435254, -73.9782204"
+      },
+      {
+        "id": "57506d62f57802807471dcdf",
+        "name": "1 East 66Th Street Kitchen",
+        "cuisine": "Cuban",
+        "rating": 1,
+        "description": "Categories: Cuban. Grades: 3, 4, 6, 0.",
+        "location": "40.7685235, -73.9692691"
+      },
+      {
+        "id": "57506d62f57802807471dce0",
+        "name": "Seuda Foods",
+        "cuisine": "Tea",
+        "rating": 0,
+        "description": "Categories: Tea. Grades: 11, 13, 7, 9, 19.",
+        "location": "40.6064339, -73.9653967"
+      },
+      {
+        "id": "57506d62f57802807471dce1",
+        "name": "Carvel Ice Cream",
+        "cuisine": "American",
+        "rating": 0,
+        "description": "Categories: American, Pizza. Grades: 9, 10, 13.",
+        "location": "40.7386417, -73.7032601"
+      },
+      {
+        "id": "57506d62f57802807471dce2",
+        "name": "Nordic Delicacies",
+        "cuisine": "Confectionary",
+        "rating": 0,
+        "description": "Categories: Confectionary. Grades: 4, 3, 10.",
+        "location": "40.6353674, -74.0259567"
+      },
+      {
+        "id": "57506d62f57802807471dce3",
+        "name": "Glorious Food",
+        "cuisine": "Donuts",
+        "rating": 3,
+        "description": "Categories: Donuts, Cuban, Russian. Grades: 12, 16, 9, 13, 11.",
+        "location": "40.767461, -73.95171"
+      },
+      {
+        "id": "kras1",
+        "name": "Khozyain Taygi",
+        "cuisine": "Siberian",
+        "rating": 5,
+        "description": "Traditional Siberian menu with a rustic interior and museum exhibits. Highly reviewed for local dishes and warm service.",
+        "location": "56.0090, 92.8700"
+      },
+      {
+        "id": "kras2",
+        "name": "Svin'ya i Biser",
+        "cuisine": "European",
+        "rating": 5,
+        "description": "Popular pub and restaurant with European and meat-focused dishes, burgers and steaks with a cozy vibe.",
+        "location": "56.0100, 92.8700"
+      },
+      {
+        "id": "kras3",
+        "name": "Mama Roma",
+        "cuisine": "Italian",
+        "rating": 4,
+        "description": "Casual Italian restaurant with classic pasta and pizza, known for good atmosphere and quality food.",
+        "location": "56.0105, 92.8710"
+      },
+      {
+        "id": "kras4",
+        "name": "Bulgakov Bar",
+        "cuisine": "Russian/European",
+        "rating": 4,
+        "description": "Stylish restaurant and bar with a creative menu featuring Russian and European fusion dishes.",
+        "location": "56.0095, 92.8705"
+      },
+      {
+        "id": "kras5",
+        "name": "0.75 Please Wine & Kitchen",
+        "cuisine": "European",
+        "rating": 5,
+        "description": "Upscale wine bar and kitchen with a modern European menu, excellent wine pairings and chef-led tasting options.",
+        "location": "56.0102, 92.8698"
+      },
+      {
+        "id": "kras6",
+        "name": "Tunguska",
+        "cuisine": "Siberian",
+        "rating": 5,
+        "description": "Highly rated restaurant serving modern Siberian cuisine with local ingredients and refined preparation.",
+        "location": "56.0110, 92.8715"
+      },
+      {
+        "id": "kras7",
+        "name": "Fresco",
+        "cuisine": "European",
+        "rating": 4,
+        "description": "European restaurant with refined, seasonal menus and creative culinary techniques.",
+        "location": "56.0098, 92.8708"
+      },
+      {
+        "id": "kras8",
+        "name": "Hello Wine",
+        "cuisine": "European",
+        "rating": 4,
+        "description": "Wine-centric restaurant with comfort-food dishes and an approachable wine list.",
+        "location": "56.0108, 92.8712"
+      },
+      {
+        "id": "kras9",
+        "name": "Sibiryaki",
+        "cuisine": "Russian",
+        "rating": 4,
+        "description": "Family-friendly venue with traditional Russian and Siberian dishes and a warm atmosphere.",
+        "location": "56.0094, 92.8720"
+      },
+      {
+        "id": "kras10",
+        "name": "Boho Chic",
+        "cuisine": "Eastern/European",
+        "rating": 4,
+        "description": "Versatile restaurant with a mixed menu covering Eastern European and Caucasian favorites.",
+        "location": "56.0089, 92.8717"
+      },
+      {
+        "id": "kras11",
+        "name": "Белый Лес (Bely Les)",
+        "cuisine": "Russian",
+        "rating": 4,
+        "description": "Country-style restaurant with European and Russian cuisine in a relaxed countryside setting.",
+        "location": "56.0085, 92.8623"
+      },
+      {
+        "id": "kras12",
+        "name": "Кафе Грани (Cafe Grani)",
+        "cuisine": "European",
+        "rating": 3,
+        "description": "European café with a friendly atmosphere and moderate prices, good for casual meals.",
+        "location": "56.0090, 92.8730"
+      }
+  ]
+  
